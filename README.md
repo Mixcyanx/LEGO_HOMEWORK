@@ -1,3 +1,33 @@
+# LEGO Minifigure
+
+![LEGO Minifigure｜幸運物的互動故事](.github/media/project-cover.png)
+
+**幸運物的互動故事**
+
+多媒體網頁設計課程作業，透過樂高人偶呈現韌性、認同和創造力。
+
+[MakerLog 作品集](https://mixcyanx.github.io/makerlog/)
+
+## 專案重點
+
+- 以章節編排呈現人偶背景和個人故事。
+- 以視覺變化和動態腳本回應瀏覽操作。
+- 以「今日幸運積木」提供可操作的收尾。
+
+## 如何開始
+
+在瀏覽器開啟 `index.html`，由故事首屏往下瀏覽，最後體驗幸運積木。
+
+## 專案入口
+
+- [`index.html`](index.html)
+- [`style.css`](style.css)
+- [`script.js`](script.js)
+
+---
+
+## 既有文件
+
 # 幸運物展示網頁：LEGO Minifigure（樂高人偶）
 > **輔仁大學 大二《多媒體網頁設計》課程作業**  
 > 作業主題：幸運物網頁製作・故事驅動・動態互動腳本與 Prompt 紀錄
